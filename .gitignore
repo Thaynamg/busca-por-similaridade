@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.zip
+*.spec
+.env
+*.mp3
+*.wav
+*.m4a
+*.ogg
+dist/
+build/
+busca_lojas.json
